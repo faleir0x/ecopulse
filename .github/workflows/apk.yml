@@ -51,7 +51,7 @@ jobs:
           if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then versao="${GITHUB_REF_NAME#v}"; else versao="0.0.0-${GITHUB_SHA::7}"; fi
           echo "ECOPULSE_VERSAO=$versao" >> "$GITHUB_ENV"
           echo "ECOPULSE_VERSION_CODE=$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Sem cache em build de release (evita envenenamento de cache)
           node-version: 24

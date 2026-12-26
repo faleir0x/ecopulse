@@ -6,7 +6,7 @@ requires-python = ">=3.13"
 dependencies = [
     "cryptography>=46",
     "ecopulse-common",
-    "httpx>=0.28",
+    "httpx>=0.29.0",
 ]
 
 [tool.uv.sources]

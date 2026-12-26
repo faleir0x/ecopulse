@@ -3,7 +3,7 @@ name = "ecopulse-environment"
 version = "0.1.0"
 description = "Coleta clima e qualidade do ar (Open-Meteo ou simulador) e publica leitura.ambiente"
 requires-python = ">=3.13"
-dependencies = ["ecopulse-common", "httpx>=0.28"]
+dependencies = ["ecopulse-common", "httpx>=0.29.0"]
 
 [tool.uv.sources]
 ecopulse-common = { workspace = true }
